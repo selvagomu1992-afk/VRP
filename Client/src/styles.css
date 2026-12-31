@@ -544,6 +544,231 @@ textarea {
   color: var(--muted);
 }
 
+/* ---------- All-India Delivery Map ---------- */
+.india-delivery-section {
+  background: linear-gradient(180deg, #fff8f1 0%, #fff0e2 100%);
+}
+
+.india-delivery-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.75rem);
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  border: 1px solid rgba(217, 67, 0, 0.12);
+  border-radius: var(--radius-xl);
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.india-delivery-copy h2 {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.6vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.india-delivery-copy h2 span {
+  display: block;
+  color: var(--orange-deep);
+}
+
+.india-delivery-copy p {
+  max-width: 48ch;
+  margin: 0 0 1.35rem;
+  color: var(--muted);
+}
+
+.india-delivery-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1.35rem;
+  color: var(--black-soft);
+  font-weight: 800;
+}
+
+.india-delivery-badge span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  box-shadow: 0 0 0 5px rgba(37, 211, 102, 0.15);
+}
+
+.india-map-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 430px;
+  padding: 1.15rem 1.25rem 0.85rem;
+  border: 1px solid rgba(217, 67, 0, 0.12);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.96), rgba(255, 246, 237, 0.84) 68%),
+    #fff6ed;
+  overflow: hidden;
+}
+
+.india-map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 1rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.india-map-caption > span {
+  font-weight: 700;
+}
+
+.india-map-caption strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--orange-deep);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+}
+
+.india-map-caption strong i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--orange-primary);
+}
+
+.india-delivery-map {
+  display: block;
+  width: min(100%, 390px);
+  height: auto;
+  margin: -0.35rem auto -0.5rem;
+  overflow: visible;
+}
+
+.india-map-land {
+  fill: url("#india-map-fill");
+  stroke: rgba(217, 67, 0, 0.48);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.delivery-route {
+  fill: none;
+  stroke: var(--orange-primary);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 5 7;
+  opacity: 0.82;
+  animation: delivery-route-flow 3.8s linear infinite;
+}
+
+.route-mumbai,
+.route-bengaluru {
+  animation-delay: -1.3s;
+}
+
+.route-ahmedabad,
+.route-chennai {
+  animation-delay: -2.5s;
+}
+
+.delivery-city-pulse,
+.delivery-hub-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: delivery-marker-pulse 2.6s ease-out infinite;
+}
+
+.delivery-city-pulse {
+  fill: rgba(255, 90, 0, 0.2);
+}
+
+.delivery-city-dot {
+  fill: var(--orange-deep);
+  stroke: var(--white);
+  stroke-width: 1.5;
+}
+
+.delivery-city text,
+.delivery-hub text {
+  fill: var(--black-soft);
+  font-family: var(--font-body);
+  font-size: 9px;
+  font-weight: 800;
+  paint-order: stroke;
+  stroke: #fff8f1;
+  stroke-linejoin: round;
+  stroke-width: 3px;
+}
+
+.delivery-hub-pulse {
+  fill: rgba(37, 211, 102, 0.24);
+}
+
+.delivery-hub-dot {
+  fill: var(--whatsapp-dark);
+  stroke: var(--white);
+  stroke-width: 2;
+}
+
+.delivery-hub text {
+  fill: #126431;
+}
+
+.india-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem 1.25rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.india-map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.india-map-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--whatsapp-dark);
+}
+
+.india-map-legend span + span i {
+  width: 15px;
+  height: 0;
+  border-top: 2px dashed var(--orange-primary);
+  border-radius: 0;
+  background: transparent;
+}
+
+@keyframes delivery-route-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes delivery-marker-pulse {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.55);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.8);
+  }
+}
+
 /* ---------- Marquee Ticker ---------- */
 .marquee {
   background: var(--black);
@@ -1883,8 +2108,13 @@ textarea {
   .hero-grid,
   .size-layout,
   .enquiry-grid,
-  .promo-banner-wide {
+  .promo-banner-wide,
+  .india-delivery-card {
     grid-template-columns: 1fr;
+  }
+  .india-map-panel {
+    width: min(100%, 560px);
+    margin-inline: auto;
   }
   .promo-banner-actions {
     justify-content: flex-start;
@@ -1953,8 +2183,16 @@ textarea {
   .size-panel,
   .contact-card,
   .enquiry-form-card,
-  .promo-banner-wide {
+  .promo-banner-wide,
+  .india-delivery-card {
     padding: 1.45rem 1.2rem;
+  }
+  .india-delivery-section {
+    padding: 3rem 0;
+  }
+  .india-map-panel {
+    min-height: 0;
+    padding: 0.85rem 0.65rem 0.75rem;
   }
   .topbar-inner {
     font-size: 0.74rem;
@@ -1964,5 +2202,13 @@ textarea {
   }
   .brand-name {
     font-size: 0.94rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .delivery-route,
+  .delivery-city-pulse,
+  .delivery-hub-pulse {
+    animation: none;
   }
 }

@@ -480,6 +480,115 @@ export default function HomePage() {
           </div>
         </div>
 
+        {/* All-India Delivery */}
+        <section className="section india-delivery-section" aria-labelledby="india-delivery-title">
+          <div className="container">
+            <div className="india-delivery-card">
+              <div className="india-delivery-copy">
+                <span className="eyebrow">From Coimbatore to India</span>
+                <h2 id="india-delivery-title">
+                  Packaging made here.
+                  <span> Delivered across India.</span>
+                </h2>
+                <p>
+                  We manufacture in Sulur, Coimbatore and arrange delivery for customers across
+                  India. Tell us your location and requirements for a delivery quote.
+                </p>
+                <div className="india-delivery-badge">
+                  <span aria-hidden="true" />
+                  All-India delivery
+                </div>
+                <a className="btn btn-dark" href="#enquiry">
+                  Get a Delivery Quote
+                </a>
+              </div>
+
+              <div className="india-map-panel">
+                <div className="india-map-caption">
+                  <span>Dispatching nationwide</span>
+                  <strong>SULUR, COIMBATORE <i aria-hidden="true" /> INDIA</strong>
+                </div>
+                <svg
+                  className="india-delivery-map"
+                  viewBox="0 0 360 430"
+                  role="img"
+                  aria-labelledby="india-map-title india-map-description"
+                >
+                  <title id="india-map-title">All-India delivery from Coimbatore</title>
+                  <desc id="india-map-description">
+                    Animated delivery routes connect Coimbatore with major cities across India.
+                  </desc>
+                  <defs>
+                    <linearGradient id="india-map-fill" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stopColor="#fff4e8" />
+                      <stop offset="100%" stopColor="#ffe0c2" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    className="india-map-land"
+                    d="M78 69 96 53 122 45 144 50 163 43 183 51 204 57 222 63 243 59 260 70 278 77 291 91 307 102 318 119 307 133 293 143 283 157 272 168 264 184 247 193 242 211 237 230 226 247 222 267 214 288 205 311 198 334 191 355 185 378 176 400 167 380 157 359 150 340 138 325 130 306 117 289 107 269 96 251 85 235 77 215 66 200 55 185 50 167 57 150 63 132 70 115 72 96 80 81Z"
+                  />
+
+                  <g className="delivery-routes" aria-hidden="true">
+                    <path className="delivery-route route-delhi" d="M172 338 Q128 225 137 104" />
+                    <path className="delivery-route route-mumbai" d="M172 338 Q94 289 101 224" />
+                    <path className="delivery-route route-ahmedabad" d="M172 338 Q82 250 88 181" />
+                    <path className="delivery-route route-hyderabad" d="M172 338 Q144 292 164 245" />
+                    <path className="delivery-route route-bengaluru" d="M172 338 Q140 323 154 292" />
+                    <path className="delivery-route route-chennai" d="M172 338 Q203 326 194 305" />
+                    <path className="delivery-route route-kolkata" d="M172 338 Q258 276 268 180" />
+                  </g>
+
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="137" cy="104" r="8" />
+                    <circle className="delivery-city-dot" cx="137" cy="104" r="3.5" />
+                    <text x="148" y="108">Delhi</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="88" cy="181" r="8" />
+                    <circle className="delivery-city-dot" cx="88" cy="181" r="3.5" />
+                    <text x="39" y="174">Ahmedabad</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="101" cy="224" r="8" />
+                    <circle className="delivery-city-dot" cx="101" cy="224" r="3.5" />
+                    <text x="51" y="239">Mumbai</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="164" cy="245" r="8" />
+                    <circle className="delivery-city-dot" cx="164" cy="245" r="3.5" />
+                    <text x="174" y="249">Hyderabad</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="154" cy="292" r="8" />
+                    <circle className="delivery-city-dot" cx="154" cy="292" r="3.5" />
+                    <text x="91" y="300">Bengaluru</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="194" cy="305" r="8" />
+                    <circle className="delivery-city-dot" cx="194" cy="305" r="3.5" />
+                    <text x="204" y="312">Chennai</text>
+                  </g>
+                  <g className="delivery-city">
+                    <circle className="delivery-city-pulse" cx="268" cy="180" r="8" />
+                    <circle className="delivery-city-dot" cx="268" cy="180" r="3.5" />
+                    <text x="278" y="184">Kolkata</text>
+                  </g>
+                  <g className="delivery-hub">
+                    <circle className="delivery-hub-pulse" cx="172" cy="338" r="14" />
+                    <circle className="delivery-hub-dot" cx="172" cy="338" r="6" />
+                    <text x="185" y="355">Coimbatore</text>
+                  </g>
+                </svg>
+                <div className="india-map-legend">
+                  <span><i aria-hidden="true" /> Manufacturing &amp; dispatch hub</span>
+                  <span><i aria-hidden="true" /> Delivery routes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Products Section */}
         <section className="section section-orange-light" id="products">
           <div className="container">
