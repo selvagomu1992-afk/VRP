@@ -1,6 +1,9 @@
 import axios from "axios";
 
-const API_BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const API_BASE = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "https://vrp-8ton.onrender.com" : "")
+).replace(/\/$/, "");
 const TOKEN_STORAGE_KEY = "vrp_admin_token";
 
 export const api = axios.create({
